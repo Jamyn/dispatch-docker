@@ -7,7 +7,7 @@ services:
       - .env
     # Digest of the multi-arch manifest list for 18.4 (amd64 + arm64/v8 + arm),
     # so the tag cannot be repointed under us. Update tag and digest together.
-    image: postgres:18.4@sha256:a02db8cac496f15b094798a38254f14d6e00741f709360e5e00bb6668ea31636
+    image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
     # No host port mapping: web, scheduler, and every install.sh database step
     # reach Postgres by service name over the compose network. Publishing 5432
     # exposed the database on all host interfaces with default credentials.
